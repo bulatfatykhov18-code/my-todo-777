@@ -4,7 +4,7 @@
 Без регистраций и лишней воды.
 
 🔗 **Открыть сайт:**
-[bulatfatykhov18-code.github.io/my-todo-777](https://github.io)
+https://bulatfatykhov18-code.github.io/my-todo-777/
 
 ---
 
